@@ -6,33 +6,8 @@
 
 <div align="center">
   <br/><br/>
-
   <h1>Janardhan S</h1>
-  <h3>Software Developer • Backend &amp; Web Systems • Algorithmic Thinker</h3>
-
-  <br/>
-
-  <a href="https://github.com/JanardhanS56">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/janardhan-s-ambekar">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn" />
-  </a>
-  <a href="mailto:janardhans2416@gmail.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email" />
-  </a>
-
-  <br/><br/>
-
-  <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=300&pause=500&color=00FF41&background=000000&center=true&vCenter=true&width=650&lines=Loading+%5B++++++++++++++++++++%5D+0%25;Loading+%5B0101++++++++++++++++%5D+20%25;Loading+%5B0101010101++++++++++%5D+50%25;Loading+%5B0101010101010101++++%5D+80%25;Loading+%5B01010101010101010101%5D+100%25;%3E+whoami&repeat=false" alt="Loading Binary" />
-  
-  <br/>
-  
-  <code> Backend and Web Systems Developer</code><br/>
-  <code> Algorithmic Thinker | Clean Code Advocate</code><br/>
-  <code> Open to Challenges and Collaborations</code>
-</div>
+  <h3>AI Enthusiast • Backend &amp; Web Systems • Algorithmic Thinker</h3>
 
   <img src="https://komarev.com/ghpvc/?username=JanardhanS56&label=UPLINK+COUNT&color=00FF41&style=for-the-badge" alt="Profile views" />
 
@@ -43,9 +18,9 @@
 ---
 <!-- ═══════════════════════════ TECH STACK ══════════════════════════ -->
 
-<h3 align="center">$ ls ./tech_stack</h3>
+<h3 align="center">TECH STACK</h3>
 
-<div align="center">
+<div align="left">
 
   **Languages**
 
@@ -53,10 +28,8 @@
   <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00FF41" />
   <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=00FF41" />
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41" />
-  <img src="https://img.shields.io/badge/Scala-000000?style=for-the-badge&logo=scala&logoColor=00FF41" />
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=00FF41" />
-  <img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=00FF41" />
-
+ 
   **Frontend & Backend**
 
   <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=00FF41" />
@@ -68,6 +41,7 @@
   <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=00FF41" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=00FF41" />
 
+ 
   **Data & Tooling**
 
   <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00FF41" />
@@ -81,15 +55,11 @@
   <img src="https://img.shields.io/badge/Vitest-000000?style=for-the-badge&logo=vitest&logoColor=00FF41" />
 
 </div>
-
 <br/>
 
 ---
 
 <!-- ═══════════════════════════ DIAGNOSTICS ═════════════════════════ -->
-
-<h3 align="center">$ system_diagnostics</h3>
-
 <div align="center">
   <br/><br/>
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=JanardhanS56&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=00FF41&text_color=C9D1D9&icon_color=00FF41" alt="GitHub stats" />
@@ -103,7 +73,7 @@
 
 <!-- ═══════════════════════════ CONNECT ═════════════════════════════ -->
 
-<h3 align="center">$ ./connect --with janardhan</h3>
+<h3 align="center">Connect with Janardhan!</h3>
 
 <div align="center">
 
@@ -119,7 +89,6 @@
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1000&pause=300&color=00FF41&background=000000&center=true&vCenter=true&width=700&lines=01000010+01100101;01100011+01110010+01100101+01100001+01110100+01101001+01110110+01100101;01000010+01100101;01100100+01100101+01101100+01110101+01110011+01101001+01101111+01101110+01100001+01101100&repeat=false" alt="Be creative, Be delusional" />
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:000000&height=100&section=footer" />
 
