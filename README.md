@@ -9,7 +9,7 @@
   <h1>Janardhan S</h1>
   <h3>AI Enthusiast • Backend &amp; Web Systems • Algorithmic Thinker</h3>
 
-  <img src="https://komarev.com/ghpvc/?username=JanardhanS56&label=UPLINK+COUNT&color=00FF41&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=JanardhanS56&label=Profile+Views&color=00FF41&style=for-the-badge" alt="Profile views" />
 
 </div>
 
